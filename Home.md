@@ -1,8 +1,4 @@
 <p align="center">
-    <img src="https://github.com/JJaraM/blog-microservice-post/blob/master/src/main/resources/logo-210x.png" height="210">
-</p>
-
-<p align="center">
     <h2 align="center">Post Web Service</h2>
     <p align="center">A web service using webflux to store the personal post from the blog site</p>
 </p>
