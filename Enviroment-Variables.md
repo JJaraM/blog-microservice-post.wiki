@@ -18,5 +18,7 @@
 
 ## Deployment Variables
 
+| Variable      | Description           | 
+| ------------- |:-------------:| 
 | GITHUB_TOKEN | Token used to download the custom dependencies |
 | MAVEN_SETTINGS_PATH | Variable used to overwrite the maven settings |
