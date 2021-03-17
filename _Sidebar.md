@@ -5,4 +5,4 @@
 * [Local Setup](https://github.com/JJaraM/blog-microservice-post/wiki/Local-Setup)
 
 # **Dependencies**
-* [Application] (https://github.com/JJaraM/blog-microservice-post/wiki/Application-Dependencies)
+* [Application](https://github.com/JJaraM/blog-microservice-post/wiki/Application-Dependencies)
