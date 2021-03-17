@@ -32,10 +32,12 @@
     <a href="https://github.com/JJaraM/blog-microservice-post/issues/new/choose">Request Feature</a>
 </p>
 
-The post web service is a java api used to for the crud operations to handle post actions.
-
 <p align="center">
     <a href="/docs/README.md">English</a>
     ·
     <a href="/docs/README_ES.md">Español</a>
 </p>
+
+***
+
+This is a web service build in java that helps to manage crud operations for posts.
