@@ -1,4 +1,4 @@
-![logo](https://github.com/JJaraM/blog-microservice-post/blob/master/src/main/resources/logo-210x.png)
+![logo](https://github.com/JJaraM/blog-microservice-ui/blob/master/src/main/resources/public/logo-210x.png?raw=true)
 
 # **Set Guide**
 * [Enviroment Variables](https://github.com/JJaraM/blog-microservice-post/wiki/Enviroment-Variables)
