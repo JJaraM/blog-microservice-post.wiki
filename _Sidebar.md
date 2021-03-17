@@ -2,3 +2,4 @@
 
 # **Set Guide**
 * [Enviroment Variables](https://github.com/JJaraM/blog-microservice-post/wiki/Enviroment-Variables)
+* [Local Setup](https://github.com/JJaraM/blog-microservice-post/wiki/Local-Setup)
